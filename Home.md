@@ -42,3 +42,6 @@ console.log(adapter.address);
 Before this would result in a null listing on the console, but now you should have the bluetooth address in the console. I have verified discovery works and other Bluetooth functions.
 
 =======================================================
+
+http://forum.xda-developers.com/gear-s/development/definitive-guide-to-rooting-gear-s-t2973455
+
