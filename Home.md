@@ -45,3 +45,4 @@ Before this would result in a null listing on the console, but now you should ha
 
 http://forum.xda-developers.com/gear-s/development/definitive-guide-to-rooting-gear-s-t2973455
 
+http://www.xda-developers.com/how-to-root-the-samsung-galaxy-gear-and-install-pie-controls-xda-developer-tv/
