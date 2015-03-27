@@ -49,3 +49,6 @@ http://www.xda-developers.com/how-to-root-the-samsung-galaxy-gear-and-install-pi
 
 // GEAR S
 http://forum.xda-developers.com/gear-s/development/definitive-guide-to-rooting-gear-s-t2973455
+
+// YOUTUBE
+https://www.youtube.com/watch?v=CirTJb3Erqc
