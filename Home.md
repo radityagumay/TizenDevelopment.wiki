@@ -55,3 +55,5 @@ https://www.youtube.com/watch?v=CirTJb3Erqc
 
 <h3>Grab the source code for the Tizen Samsung Gear 2 and Gear 2 Neo</h3>
 <p><a href="http://www.tizenexperts.com/2014/05/developers-grab-source-code-tizen-samsung-gear-2-gear-2-neo/">Link</a></p>
+
+http://www.tizenexperts.com/2014/05/firmware-update-your-original-samsung-galaxy-gear-to-tizen/
